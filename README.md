@@ -2,6 +2,8 @@
 
 PRERA connects event organizers with brands and sponsors, and provides a way for students and professionals to apply to work with the PRERA team.
 
+## live on : www.prera.company
+
 ## Features
 
 - Home, About, Events, Partners and Connect pages.
